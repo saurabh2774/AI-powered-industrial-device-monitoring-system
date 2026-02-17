@@ -1,0 +1,4 @@
+device_name=Industrial_Motor_01
+temperature=120
+pressure=15
+voltage=275
